@@ -897,8 +897,8 @@ const wording = {
     de: 'Bundle-Registrierung abschließen',
   },
   voucherActivateDescription: {
-    en: 'Complete your registration to unlock premium Fotogram features included with your camera bundle',
-    de: 'Vervollständigen Sie Ihre Registrierung, um Premium-Fotogram-Funktionen freizuschalten, die in Ihrem Kamera-Bundle enthalten sind',
+    en: 'Complete your registration to unlock premium Fotogram features included with your bundle',
+    de: 'Vervollständigen Sie Ihre Registrierung, um Premium-Fotogram-Funktionen freizuschalten, die in Ihrem Bundle enthalten sind',
   },
   voucherSuccessMessage: {
     en: 'Bundle access activated successfully! Check your email for login details.',

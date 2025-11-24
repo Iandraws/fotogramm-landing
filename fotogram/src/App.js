@@ -147,7 +147,7 @@ function App() {
       de: 'Treten Sie dem Fotogram Technology Hub bei und vernetzen Sie sich mit anderen Kreativen.',
     },
     '/:promoter/:code': {
-      en: 'Activate your camera bundle voucher and unlock premium Fotogram features.',
+      en: 'Activate your bundle voucher and unlock premium Fotogram features.',
       de: 'Aktivieren Sie Ihren Kamera-Bundle-Gutschein und schalten Sie Premium-Fotogram-Funktionen frei.',
     },
   };
