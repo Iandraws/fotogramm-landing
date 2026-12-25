@@ -1,0 +1,10 @@
+# One address per page: https and no www. Without this, Google sees http:// and www. as copies.
+RewriteEngine On
+RewriteCond %{HTTPS} off [OR]
+RewriteCond %{HTTP_HOST} ^www\. [NC]
+RewriteRule ^ https://fotogram.technology%{REQUEST_URI} [L,R=301]
+
+# The app routes in the browser: every address that isn't a file is index.html
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^ /index.html [L]
