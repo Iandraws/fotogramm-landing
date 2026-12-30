@@ -19,7 +19,6 @@ import TermsAndConditionsDe from './components/TermsAndConditionsDe';
 import TermsAndConditionsEn from './components/TermsAndConditionsEn';
 import VoucherSignUpForm from './components/VoucherSignUpForm';
 import WhoWeAre from './components/WhoWeAre';
-import JoinHub from './components/JoinHub';
 
 if (window.location.hostname !== 'localhost') {
   LogRocket.init('edvm0h/fotogram-landing-page');
@@ -78,10 +77,6 @@ function App() {
     '/de/privacy-policy': {
       en: 'Privacy Policy - Fotogram Technology',
       de: 'Datenschutzerklärung - Fotogram Technology',
-    },
-    '/join-hub': {
-      en: 'Join Hub - Fotogram Technology',
-      de: 'Join Hub - Fotogram Technology',
     },
     '/:promoter/:code': {
       en: 'Voucher Signup - Fotogram Technology',
@@ -142,10 +137,6 @@ function App() {
       en: "Learn about Fotogram Technology's privacy practices.",
       de: 'Erfahren Sie mehr über die Datenschutzpraktiken von Fotogram Technology.',
     },
-    '/join-hub': {
-      en: 'Join the Fotogram Technology hub and connect with other creatives.',
-      de: 'Treten Sie dem Fotogram Technology Hub bei und vernetzen Sie sich mit anderen Kreativen.',
-    },
     '/:promoter/:code': {
       en: 'Activate your bundle voucher and unlock premium Fotogram features.',
       de: 'Aktivieren Sie Ihren Kamera-Bundle-Gutschein und schalten Sie Premium-Fotogram-Funktionen frei.',
@@ -178,10 +169,6 @@ function App() {
           <Route
             path="/:promoter/:code"
             element={<VoucherSignUpForm />}
-          />
-            <Route
-            path="/join-hub"
-            element={<JoinHub />}
           />
           <Route
             path="/faq"

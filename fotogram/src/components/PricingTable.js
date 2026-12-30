@@ -160,11 +160,6 @@ const PricingTable = ({
       return;
     }
 
-    if (plan.isBusiness === false) {
-      navigate(`/join-hub`);
-      return;
-    }
-
     navigate(`/signup?plan=${plan.package}&yearly=${isYearly}`);
     return;
   };

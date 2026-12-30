@@ -532,14 +532,6 @@ const wording = {
     de: 'Jetzt 30 Tage kostenlos testen',
     en: 'Start your free 30 Days trial',
   },
-  usernameError: {
-    en: 'Username can only contain letters, numbers, and dots',
-    de: 'Der Benutzername darf nur Buchstaben, Zahlen und Punkte enthalten',
-  },
-  username: {
-    en: 'Username',
-    de: 'Benutzername',
-  },
   emailError: {
     en: 'Please enter a valid email address',
     de: 'Bitte geben Sie eine gültige E-Mail-Adresse ein',
@@ -606,14 +598,6 @@ const wording = {
     en: 'Password must be at least 8 characters long, include an uppercase letter, a number, and a special character',
     de: 'Das Passwort muss mindestens 8 Zeichen lang sein, einen Großbuchstaben, eine Zahl und ein Sonderzeichen enthalten',
   },
-  hubWelcome: {
-    en: 'Welcome to the Hub! Check your email for your password and further details.',
-    de: 'Willkommen im Hub! Überprüfen Sie Ihre E-Mails, um Ihr Passwort und weitere Details zu erhalten.',
-  },
-  privateSignup: {
-    en: 'Sign up for Private Package now',
-    de: 'Jetzt für das Private-Paket anmelden',
-  },
   proSignup: {
     en: 'Sign up for Pro Package now',
     de: 'Jetzt für das Pro-Paket anmelden',
@@ -626,19 +610,7 @@ const wording = {
     en: 'Sign up for Lite Package now',
     de: 'Jetzt für das Lite-Paket anmelden',
   },
-  join5000: {
-    en: 'Join 5000+ Happy Hubbers!',
-    de: 'Schließen Sie sich über 5000+ glücklichen Hubbern an!',
-  },
-  joinExperience: {
-    en: 'Experience the ultimate photography journey with our attractive package.',
-    de: 'Erleben Sie die ultimative Fotografie-Reise mit unserem attraktiven Paket',
-  },
 
-  afterJoin: {
-    de: 'Nach der Anmeldung erhalten Sie eine E-Mail mit Ihrem Passwort und weiteren Details',
-    en: 'After signing up, you will receive an email with your password and further details',
-  },
 
   unlimitedClients: {
     de: 'Unbegrenzte Kunden',
